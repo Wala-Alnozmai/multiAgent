@@ -1,0 +1,681 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA0000000000000000000001 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000001 /* AppEnvironment.swift */; };
+		BA0000000000000000000002 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000002 /* RootTabView.swift */; };
+		BA0000000000000000000003 /* NutriCompassApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000003 /* NutriCompassApp.swift */; };
+		BA0000000000000000000004 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000004 /* Models.swift */; };
+		BA0000000000000000000005 /* BoundaryLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000005 /* BoundaryLogger.swift */; };
+		BA0000000000000000000006 /* SeededFallbackData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000006 /* SeededFallbackData.swift */; };
+		BA0000000000000000000007 /* SampleScanCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000009 /* SampleScanCatalog.swift */; };
+		BA0000000000000000000008 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000A /* ImagePicker.swift */; };
+		BA0000000000000000000009 /* CameraCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000B /* CameraCaptureView.swift */; };
+		BA000000000000000000000A /* ScanProcessingOrchestrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000C /* ScanProcessingOrchestrator.swift */; };
+		BA000000000000000000000B /* ScanReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000D /* ScanReviewViewModel.swift */; };
+		BA000000000000000000000C /* ScanFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000E /* ScanFlowView.swift */; };
+		BA000000000000000000000D /* BaselineOCRExtractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000000F /* BaselineOCRExtractionService.swift */; };
+		BA000000000000000000000E /* UnifiedSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000010 /* UnifiedSearchService.swift */; };
+		BA000000000000000000000F /* DiscoveryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000011 /* DiscoveryViewModel.swift */; };
+		BA0000000000000000000010 /* DiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000012 /* DiscoveryView.swift */; };
+		BA0000000000000000000011 /* PersonalLibraryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000013 /* PersonalLibraryRepository.swift */; };
+		BA0000000000000000000012 /* PersonalLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000014 /* PersonalLibraryView.swift */; };
+		BA0000000000000000000013 /* ReferenceDatabaseRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000015 /* ReferenceDatabaseRepository.swift */; };
+		BA0000000000000000000014 /* SourceProvenanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000016 /* SourceProvenanceService.swift */; };
+		BA0000000000000000000015 /* AnalysisSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000017 /* AnalysisSessionManager.swift */; };
+		BA0000000000000000000016 /* EvidenceCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000018 /* EvidenceCache.swift */; };
+		BA0000000000000000000017 /* ScientificEvidenceIntegrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000019 /* ScientificEvidenceIntegrationService.swift */; };
+		BA0000000000000000000018 /* InteractionAnalysisOrchestrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001A /* InteractionAnalysisOrchestrator.swift */; };
+		BA0000000000000000000019 /* EvidenceSummaryComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001B /* EvidenceSummaryComposer.swift */; };
+		BA000000000000000000001A /* AnalysisViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001C /* AnalysisViewModel.swift */; };
+		BA000000000000000000001B /* AnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001D /* AnalysisView.swift */; };
+		BA000000000000000000001C /* LocalReferenceDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001E /* LocalReferenceDataStore.swift */; };
+		BA000000000000000000001D /* LocalUserDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000001F /* LocalUserDataStore.swift */; };
+		BA0000000000000000000027 /* LocalDatasetIndexing.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000002A /* LocalDatasetIndexing.swift */; };
+		BA0000000000000000000028 /* PublicDatasetRepositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000002B /* PublicDatasetRepositories.swift */; };
+		BA0000000000000000000029 /* LayeredAnalysisPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000000000000000000002C /* LayeredAnalysisPipeline.swift */; };
+		BA000000000000000000001E /* reference_supplements.json in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000007 /* reference_supplements.json */; };
+		BA000000000000000000001F /* evidence_records.json in Resources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000008 /* evidence_records.json */; };
+		BA0000000000000000000020 /* NutriCompassTestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000023 /* NutriCompassTestSupport.swift */; };
+		BA0000000000000000000021 /* ScanProcessingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000024 /* ScanProcessingTests.swift */; };
+		BA0000000000000000000022 /* DiscoverySearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000025 /* DiscoverySearchTests.swift */; };
+		BA0000000000000000000023 /* PersonalLibraryPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000026 /* PersonalLibraryPersistenceTests.swift */; };
+		BA0000000000000000000024 /* AnalysisFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000027 /* AnalysisFlowTests.swift */; };
+		BA0000000000000000000025 /* AIConstraintTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000028 /* AIConstraintTests.swift */; };
+		BA0000000000000000000026 /* EdgeCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB0000000000000000000029 /* EdgeCaseTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AC0000000000000000000012 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC0000000000000000000002;
+			remoteInfo = NutriCompass;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AB0000000000000000000001 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		AB0000000000000000000002 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		AB0000000000000000000003 /* NutriCompassApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutriCompassApp.swift; sourceTree = "<group>"; };
+		AB0000000000000000000004 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AB0000000000000000000005 /* BoundaryLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoundaryLogger.swift; sourceTree = "<group>"; };
+		AB0000000000000000000006 /* SeededFallbackData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeededFallbackData.swift; sourceTree = "<group>"; };
+		AB0000000000000000000007 /* reference_supplements.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = reference_supplements.json; sourceTree = "<group>"; };
+		AB0000000000000000000008 /* evidence_records.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = evidence_records.json; sourceTree = "<group>"; };
+		AB0000000000000000000009 /* SampleScanCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleScanCatalog.swift; sourceTree = "<group>"; };
+		AB000000000000000000000A /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		AB000000000000000000000B /* CameraCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraCaptureView.swift; sourceTree = "<group>"; };
+		AB000000000000000000000C /* ScanProcessingOrchestrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanProcessingOrchestrator.swift; sourceTree = "<group>"; };
+		AB000000000000000000000D /* ScanReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanReviewViewModel.swift; sourceTree = "<group>"; };
+		AB000000000000000000000E /* ScanFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFlowView.swift; sourceTree = "<group>"; };
+		AB000000000000000000000F /* BaselineOCRExtractionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaselineOCRExtractionService.swift; sourceTree = "<group>"; };
+		AB0000000000000000000010 /* UnifiedSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedSearchService.swift; sourceTree = "<group>"; };
+		AB0000000000000000000011 /* DiscoveryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryViewModel.swift; sourceTree = "<group>"; };
+		AB0000000000000000000012 /* DiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryView.swift; sourceTree = "<group>"; };
+		AB0000000000000000000013 /* PersonalLibraryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalLibraryRepository.swift; sourceTree = "<group>"; };
+		AB0000000000000000000014 /* PersonalLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalLibraryView.swift; sourceTree = "<group>"; };
+		AB0000000000000000000015 /* ReferenceDatabaseRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceDatabaseRepository.swift; sourceTree = "<group>"; };
+		AB0000000000000000000016 /* SourceProvenanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceProvenanceService.swift; sourceTree = "<group>"; };
+		AB0000000000000000000017 /* AnalysisSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisSessionManager.swift; sourceTree = "<group>"; };
+		AB0000000000000000000018 /* EvidenceCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvidenceCache.swift; sourceTree = "<group>"; };
+		AB0000000000000000000019 /* ScientificEvidenceIntegrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScientificEvidenceIntegrationService.swift; sourceTree = "<group>"; };
+		AB000000000000000000001A /* InteractionAnalysisOrchestrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionAnalysisOrchestrator.swift; sourceTree = "<group>"; };
+		AB000000000000000000001B /* EvidenceSummaryComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvidenceSummaryComposer.swift; sourceTree = "<group>"; };
+		AB000000000000000000001C /* AnalysisViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisViewModel.swift; sourceTree = "<group>"; };
+		AB000000000000000000001D /* AnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisView.swift; sourceTree = "<group>"; };
+		AB000000000000000000001E /* LocalReferenceDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalReferenceDataStore.swift; sourceTree = "<group>"; };
+		AB000000000000000000001F /* LocalUserDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalUserDataStore.swift; sourceTree = "<group>"; };
+		AB000000000000000000002A /* LocalDatasetIndexing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDatasetIndexing.swift; sourceTree = "<group>"; };
+		AB000000000000000000002B /* PublicDatasetRepositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PublicDatasetRepositories.swift; sourceTree = "<group>"; };
+		AB000000000000000000002C /* LayeredAnalysisPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayeredAnalysisPipeline.swift; sourceTree = "<group>"; };
+		AB0000000000000000000020 /* NutriCompass-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = NutriCompass-Info.plist; sourceTree = "<group>"; };
+		AB0000000000000000000021 /* NutriCompass.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = NutriCompass.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB0000000000000000000022 /* NutriCompassTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = NutriCompassTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB0000000000000000000023 /* NutriCompassTestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NutriCompassTestSupport.swift; sourceTree = "<group>"; };
+		AB0000000000000000000024 /* ScanProcessingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanProcessingTests.swift; sourceTree = "<group>"; };
+		AB0000000000000000000025 /* DiscoverySearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoverySearchTests.swift; sourceTree = "<group>"; };
+		AB0000000000000000000026 /* PersonalLibraryPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalLibraryPersistenceTests.swift; sourceTree = "<group>"; };
+		AB0000000000000000000027 /* AnalysisFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisFlowTests.swift; sourceTree = "<group>"; };
+		AB0000000000000000000028 /* AIConstraintTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIConstraintTests.swift; sourceTree = "<group>"; };
+		AB0000000000000000000029 /* EdgeCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EdgeCaseTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC0000000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC000000000000000000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000003 /* src */,
+				AA0000000000000000000013 /* tests */,
+				AB0000000000000000000020 /* NutriCompass-Info.plist */,
+				AA0000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000021 /* NutriCompass.app */,
+				AB0000000000000000000022 /* NutriCompassTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000004 /* app_shell */,
+				AA0000000000000000000005 /* shared */,
+				AA0000000000000000000006 /* camera_capture */,
+				AA0000000000000000000007 /* scan_processing */,
+				AA0000000000000000000008 /* ocr_extraction */,
+				AA0000000000000000000009 /* discovery_search */,
+				AA000000000000000000000A /* personal_library */,
+				AA000000000000000000000B /* reference_database */,
+				AA000000000000000000000C /* provenance */,
+				AA000000000000000000000D /* analysis_session */,
+				AA000000000000000000000E /* evidence */,
+				AA000000000000000000000F /* interaction_analysis */,
+				AA0000000000000000000010 /* analysis_presentation */,
+				AA0000000000000000000011 /* storage */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000004 /* app_shell */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000001 /* AppEnvironment.swift */,
+				AB0000000000000000000002 /* RootTabView.swift */,
+				AB0000000000000000000003 /* NutriCompassApp.swift */,
+			);
+			path = app_shell;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000005 /* shared */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000004 /* Models.swift */,
+				AB0000000000000000000005 /* BoundaryLogger.swift */,
+				AB0000000000000000000006 /* SeededFallbackData.swift */,
+				AA0000000000000000000012 /* resources */,
+			);
+			path = shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000006 /* camera_capture */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000009 /* SampleScanCatalog.swift */,
+				AB000000000000000000000A /* ImagePicker.swift */,
+				AB000000000000000000000B /* CameraCaptureView.swift */,
+			);
+			path = camera_capture;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000007 /* scan_processing */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000000C /* ScanProcessingOrchestrator.swift */,
+				AB000000000000000000000D /* ScanReviewViewModel.swift */,
+				AB000000000000000000000E /* ScanFlowView.swift */,
+			);
+			path = scan_processing;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000008 /* ocr_extraction */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000000F /* BaselineOCRExtractionService.swift */,
+			);
+			path = ocr_extraction;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000009 /* discovery_search */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000010 /* UnifiedSearchService.swift */,
+				AB0000000000000000000011 /* DiscoveryViewModel.swift */,
+				AB0000000000000000000012 /* DiscoveryView.swift */,
+			);
+			path = discovery_search;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000A /* personal_library */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000013 /* PersonalLibraryRepository.swift */,
+				AB0000000000000000000014 /* PersonalLibraryView.swift */,
+			);
+			path = personal_library;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000B /* reference_database */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000015 /* ReferenceDatabaseRepository.swift */,
+				AB000000000000000000002B /* PublicDatasetRepositories.swift */,
+			);
+			path = reference_database;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000C /* provenance */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000016 /* SourceProvenanceService.swift */,
+			);
+			path = provenance;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000D /* analysis_session */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000017 /* AnalysisSessionManager.swift */,
+			);
+			path = analysis_session;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000E /* evidence */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000018 /* EvidenceCache.swift */,
+				AB0000000000000000000019 /* ScientificEvidenceIntegrationService.swift */,
+			);
+			path = evidence;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000000F /* interaction_analysis */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000001A /* InteractionAnalysisOrchestrator.swift */,
+				AB000000000000000000001B /* EvidenceSummaryComposer.swift */,
+				AB000000000000000000002C /* LayeredAnalysisPipeline.swift */,
+			);
+			path = interaction_analysis;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000010 /* analysis_presentation */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000001C /* AnalysisViewModel.swift */,
+				AB000000000000000000001D /* AnalysisView.swift */,
+			);
+			path = analysis_presentation;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000011 /* storage */ = {
+			isa = PBXGroup;
+			children = (
+				AB000000000000000000001E /* LocalReferenceDataStore.swift */,
+				AB000000000000000000001F /* LocalUserDataStore.swift */,
+				AB000000000000000000002A /* LocalDatasetIndexing.swift */,
+			);
+			path = storage;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000012 /* resources */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000007 /* reference_supplements.json */,
+				AB0000000000000000000008 /* evidence_records.json */,
+			);
+			path = resources;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000013 /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000014 /* functional */,
+				AA0000000000000000000015 /* ai_scope */,
+				AA0000000000000000000016 /* edge_cases */,
+				AA0000000000000000000017 /* TestSupport */,
+			);
+			path = tests;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000014 /* functional */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000024 /* ScanProcessingTests.swift */,
+				AB0000000000000000000025 /* DiscoverySearchTests.swift */,
+				AB0000000000000000000026 /* PersonalLibraryPersistenceTests.swift */,
+				AB0000000000000000000027 /* AnalysisFlowTests.swift */,
+			);
+			path = functional;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000015 /* ai_scope */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000028 /* AIConstraintTests.swift */,
+			);
+			path = ai_scope;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000016 /* edge_cases */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000029 /* EdgeCaseTests.swift */,
+			);
+			path = edge_cases;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000017 /* TestSupport */ = {
+			isa = PBXGroup;
+			children = (
+				AB0000000000000000000023 /* NutriCompassTestSupport.swift */,
+			);
+			path = TestSupport;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC0000000000000000000002 /* NutriCompass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC0000000000000000000004 /* Build configuration list for PBXNativeTarget "NutriCompass" */;
+			buildPhases = (
+				AC0000000000000000000005 /* Sources */,
+				AC0000000000000000000006 /* Frameworks */,
+				AC0000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NutriCompass;
+			productName = NutriCompass;
+			productReference = AB0000000000000000000021 /* NutriCompass.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AC000000000000000000000E /* NutriCompassTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC000000000000000000000F /* Build configuration list for PBXNativeTarget "NutriCompassTests" */;
+			buildPhases = (
+				AC000000000000000000000D /* Sources */,
+				AC000000000000000000000C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC0000000000000000000013 /* PBXTargetDependency */,
+			);
+			name = NutriCompassTests;
+			productName = NutriCompassTests;
+			productReference = AB0000000000000000000022 /* NutriCompassTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AC0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AC0000000000000000000002 = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					AC000000000000000000000E = {
+						CreatedOnToolsVersion = 26.4;
+						TestTargetID = AC0000000000000000000002;
+					};
+				};
+			};
+			buildConfigurationList = AC0000000000000000000003 /* Build configuration list for PBXProject "NutriCompass" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000001;
+			productRefGroup = AA0000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC0000000000000000000002 /* NutriCompass */,
+				AC000000000000000000000E /* NutriCompassTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC0000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA000000000000000000001E /* reference_supplements.json in Resources */,
+				BA000000000000000000001F /* evidence_records.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0000000000000000000001 /* AppEnvironment.swift in Sources */,
+				BA0000000000000000000002 /* RootTabView.swift in Sources */,
+				BA0000000000000000000003 /* NutriCompassApp.swift in Sources */,
+				BA0000000000000000000004 /* Models.swift in Sources */,
+				BA0000000000000000000005 /* BoundaryLogger.swift in Sources */,
+				BA0000000000000000000006 /* SeededFallbackData.swift in Sources */,
+				BA0000000000000000000007 /* SampleScanCatalog.swift in Sources */,
+				BA0000000000000000000008 /* ImagePicker.swift in Sources */,
+				BA0000000000000000000009 /* CameraCaptureView.swift in Sources */,
+				BA000000000000000000000A /* ScanProcessingOrchestrator.swift in Sources */,
+				BA000000000000000000000B /* ScanReviewViewModel.swift in Sources */,
+				BA000000000000000000000C /* ScanFlowView.swift in Sources */,
+				BA000000000000000000000D /* BaselineOCRExtractionService.swift in Sources */,
+				BA000000000000000000000E /* UnifiedSearchService.swift in Sources */,
+				BA000000000000000000000F /* DiscoveryViewModel.swift in Sources */,
+				BA0000000000000000000010 /* DiscoveryView.swift in Sources */,
+				BA0000000000000000000011 /* PersonalLibraryRepository.swift in Sources */,
+				BA0000000000000000000012 /* PersonalLibraryView.swift in Sources */,
+				BA0000000000000000000013 /* ReferenceDatabaseRepository.swift in Sources */,
+				BA0000000000000000000014 /* SourceProvenanceService.swift in Sources */,
+				BA0000000000000000000015 /* AnalysisSessionManager.swift in Sources */,
+				BA0000000000000000000016 /* EvidenceCache.swift in Sources */,
+				BA0000000000000000000017 /* ScientificEvidenceIntegrationService.swift in Sources */,
+				BA0000000000000000000018 /* InteractionAnalysisOrchestrator.swift in Sources */,
+				BA0000000000000000000019 /* EvidenceSummaryComposer.swift in Sources */,
+				BA000000000000000000001A /* AnalysisViewModel.swift in Sources */,
+				BA000000000000000000001B /* AnalysisView.swift in Sources */,
+				BA000000000000000000001C /* LocalReferenceDataStore.swift in Sources */,
+				BA000000000000000000001D /* LocalUserDataStore.swift in Sources */,
+				BA0000000000000000000027 /* LocalDatasetIndexing.swift in Sources */,
+				BA0000000000000000000028 /* PublicDatasetRepositories.swift in Sources */,
+				BA0000000000000000000029 /* LayeredAnalysisPipeline.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA0000000000000000000020 /* NutriCompassTestSupport.swift in Sources */,
+				BA0000000000000000000021 /* ScanProcessingTests.swift in Sources */,
+				BA0000000000000000000022 /* DiscoverySearchTests.swift in Sources */,
+				BA0000000000000000000023 /* PersonalLibraryPersistenceTests.swift in Sources */,
+				BA0000000000000000000024 /* AnalysisFlowTests.swift in Sources */,
+				BA0000000000000000000025 /* AIConstraintTests.swift in Sources */,
+				BA0000000000000000000026 /* EdgeCaseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AC0000000000000000000013 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC0000000000000000000002 /* NutriCompass */;
+			targetProxy = AC0000000000000000000012 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AC0000000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC0000000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AC000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "NutriCompass-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriCompass;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AC000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "NutriCompass-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriCompass;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AC0000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriCompassTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NutriCompass.app/NutriCompass";
+				TEST_TARGET_NAME = NutriCompass;
+			};
+			name = Debug;
+		};
+		AC0000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NutriCompassTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NutriCompass.app/NutriCompass";
+				TEST_TARGET_NAME = NutriCompass;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC0000000000000000000003 /* Build configuration list for PBXProject "NutriCompass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000008 /* Debug */,
+				AC0000000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC0000000000000000000004 /* Build configuration list for PBXNativeTarget "NutriCompass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC000000000000000000000A /* Debug */,
+				AC000000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC000000000000000000000F /* Build configuration list for PBXNativeTarget "NutriCompassTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC0000000000000000000010 /* Debug */,
+				AC0000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AC0000000000000000000001 /* Project object */;
+}

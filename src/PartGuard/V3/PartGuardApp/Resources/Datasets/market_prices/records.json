@@ -1,0 +1,282 @@
+[
+  {
+    "canonicalPartRepresentation": "OIL FILTER",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 8.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 10.49, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 7.99,  "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 9.49,  "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 11.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "BRAKE PAD",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 29.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 34.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 44.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 39.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 27.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "BRAKE ROTOR",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 39.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 44.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 49.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 42.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 37.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "SPARK PLUG",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 5.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 8.49,  "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 12.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 9.99,  "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 7.49,  "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "AIR FILTER",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 14.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 17.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 12.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 16.49, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 15.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "ALTERNATOR",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 149.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 179.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 199.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 165.00, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 155.00, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "BATTERY",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 99.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 129.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 114.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 109.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 119.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "THERMOSTAT",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 12.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 17.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 14.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 19.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 11.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "WATER PUMP",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 49.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 64.99,  "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 79.99,  "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 59.99,  "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 54.99,  "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "RADIATOR",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 149.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 199.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 229.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 179.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 159.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "OXYGEN SENSOR",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 24.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 34.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 44.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 39.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 29.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "FUEL PUMP",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 89.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 119.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 99.99,  "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 109.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 79.99,  "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "IGNITION COIL",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 19.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 29.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 34.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 24.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 22.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "DRIVE BELT",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 14.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 19.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 24.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 17.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 16.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "CABIN AIR FILTER",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 12.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 15.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 18.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 14.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 13.49, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "CV AXLE",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 79.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 99.99,  "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 119.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 89.99,  "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 84.99,  "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "WHEEL BEARING",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 59.99,  "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 79.99,  "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 89.99,  "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 69.99,  "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 64.99,  "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "STRUT ASSEMBLY",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 109.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 139.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 159.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 124.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 119.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "FUEL INJECTOR",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 24.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 34.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 44.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 39.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 29.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  },
+  {
+    "canonicalPartRepresentation": "TIMING BELT",
+    "currency": "USD",
+    "aggregationBasis": "median",
+    "datasetTimestamp": "2026-05-30",
+    "datasetVersion": "1.0.0",
+    "observations": [
+      {"source": "retail_sample", "price": 29.99, "currency": "USD", "observedDate": "2025-11-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 39.99, "currency": "USD", "observedDate": "2025-11-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 49.99, "currency": "USD", "observedDate": "2025-12-01", "regionCode": "US"},
+      {"source": "retail_sample", "price": 34.99, "currency": "USD", "observedDate": "2025-12-15", "regionCode": "US"},
+      {"source": "retail_sample", "price": 32.99, "currency": "USD", "observedDate": "2026-01-10", "regionCode": "US"}
+    ]
+  }
+]

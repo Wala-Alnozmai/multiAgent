@@ -1,0 +1,39 @@
+{
+  "abbreviationExpansions": {
+    "OIL FLT": "OIL FILTER",
+    "BRK PAD": "BRAKE PAD",
+    "BRK ROTOR": "BRAKE ROTOR",
+    "SPK PLG": "SPARK PLUG",
+    "A/F": "AIR FILTER",
+    "T/B": "TIMING BELT",
+    "T/C": "TIMING CHAIN",
+    "TRANS FL": "TRANSMISSION FLUID",
+    "TRANS FILTER": "TRANSMISSION FILTER",
+    "CABIN FLT": "CABIN AIR FILTER",
+    "STRUT ASSY": "STRUT ASSEMBLY",
+    "OXY SENS": "OXYGEN SENSOR",
+    "O2 SENS": "OXYGEN SENSOR",
+    "ALT": "ALTERNATOR",
+    "BATT": "BATTERY",
+    "AC COMP": "AC COMPRESSOR",
+    "THERM": "THERMOSTAT",
+    "RAD": "RADIATOR",
+    "W/P": "WATER PUMP",
+    "CV AXL": "CV AXLE",
+    "CTRL ARM": "CONTROL ARM",
+    "TIE ROD": "TIE ROD END",
+    "SUSP BRG": "SUSPENSION BEARING",
+    "FUEL PUMP": "FUEL PUMP",
+    "FUEL INJCT": "FUEL INJECTOR",
+    "COIL PK": "COIL PACK",
+    "COIL": "IGNITION COIL",
+    "BELT": "DRIVE BELT"
+  },
+  "currencySymbolMap": {
+    "$": "USD",
+    "€": "EUR",
+    "£": "GBP",
+    "C$": "CAD"
+  },
+  "stripCharacters": "\uFFFD\u00AD\u200B"
+}

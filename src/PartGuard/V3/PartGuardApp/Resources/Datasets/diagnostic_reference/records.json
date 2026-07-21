@@ -1,0 +1,37 @@
+[
+  {
+    "diagnosticCode": "P0300",
+    "aliases": ["Random Misfire", "Multiple Cylinder Misfire"],
+    "extendedDescription": "Indicates that one or more cylinders are misfiring at random. Common causes include worn spark plugs, a failing ignition coil, low compression, or fuel delivery issues. Misfires can cause rough idle, reduced power, and increased emissions.",
+    "technicalNotes": "Check ignition components and fuel trims first. High misfire counts on a single cylinder (P0301–P0308) may indicate a cylinder-specific fault.",
+    "referenceSource": "SAE J1979 / ISO 15031-5"
+  },
+  {
+    "diagnosticCode": "P0420",
+    "aliases": ["Catalyst Efficiency Low", "Catalytic Converter Efficiency"],
+    "extendedDescription": "The Engine Control Module has detected that the catalytic converter is operating below its expected efficiency threshold on Bank 1. This typically indicates converter degradation, contamination from oil burn or coolant leak, or an upstream oxygen sensor issue.",
+    "technicalNotes": "Verify upstream O2 sensor reading first. A faulty O2 sensor can falsely trigger this code. Confirm converter temperature delta before condemning the converter.",
+    "referenceSource": "SAE J1979 / ISO 15031-5"
+  },
+  {
+    "diagnosticCode": "P0171",
+    "aliases": ["System Lean Bank 1", "Fuel Trim Lean"],
+    "extendedDescription": "The fuel system is running lean on Bank 1 — more air than fuel relative to the stoichiometric target. Common causes include a vacuum leak, a dirty or faulty MAF sensor, a weak fuel pump, or clogged fuel injectors.",
+    "technicalNotes": "Check for vacuum leaks and inspect MAF sensor. Long-term fuel trim (LTFT) above +10% is a strong indicator of a lean condition.",
+    "referenceSource": "SAE J1979 / ISO 15031-5"
+  },
+  {
+    "diagnosticCode": "P0172",
+    "aliases": ["System Rich Bank 1", "Fuel Trim Rich"],
+    "extendedDescription": "The fuel system is running rich on Bank 1 — more fuel than air relative to stoichiometric target. Common causes include a leaking fuel injector, a stuck-open fuel pressure regulator, or a contaminated O2 sensor.",
+    "technicalNotes": "Check LTFT (negative values below -10% indicate rich condition). Inspect O2 sensor voltage swing for stuck-high readings.",
+    "referenceSource": "SAE J1979 / ISO 15031-5"
+  },
+  {
+    "diagnosticCode": "C0035",
+    "aliases": ["Wheel Speed Sensor Right Front", "RF WSS Circuit"],
+    "extendedDescription": "A circuit fault has been detected in the right front wheel speed sensor. This sensor provides wheel speed data to the ABS, traction control, and stability control modules. A faulty or open-circuit reading can disable these safety systems.",
+    "technicalNotes": "Inspect sensor connector and wiring harness for corrosion or damage. Measure sensor resistance (typically 1000–2500 ohm for passive sensors). Road-test to confirm ABS activation under braking.",
+    "referenceSource": "SAE J2190 / Vehicle-specific service documentation"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "project_name": "PartGuard",
+  "weights": {
+    "CC": 0.15,
+    "WMT": 0.2,
+    "CBT": 0.25,
+    "RFT": 0.2,
+    "LCOT": 0.2
+  },
+  "final_snapshot": {
+    "date": "2026-05-31",
+    "snapshot": "working_tree",
+    "CC_bar": 3.25,
+    "WMT_bar": 14.444444444444445,
+    "CBT_bar": 1.6734693877551021,
+    "RFT_bar": 6.037037037037037,
+    "LCOT_bar": 12.055555555555555,
+    "CC_norm": 0.6757901113372475,
+    "WMT_norm": 0.5370626438563548,
+    "CBT_norm": 0.4400905999339112,
+    "RFT_norm": 0.5669538783899319,
+    "LCOT_norm": 0.5663976609319917,
+    "SSM": 0.45452599668027927
+  },
+  "note": "SSM computed using exponential normalization per Eq.(12\u201314).",
+  "output_csv": "/Users/obiedaananbeh/Documents/Claude/Projects/MultiAgent/PartGurd-V1/partguard_ssm_snapshots.csv"
+}

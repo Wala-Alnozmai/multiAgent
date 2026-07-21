@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ev-d3-magnesium",
+    "relatedCanonicalNames": [
+      "vitamin d3 k2",
+      "magnesium glycinate"
+    ],
+    "title": "Magnesium status and vitamin D metabolism",
+    "summary": "Bundled evidence notes that magnesium status may influence vitamin D metabolism, but study designs vary.",
+    "observedEffect": "Documented literature describes magnesium as a cofactor in vitamin D metabolism pathways.",
+    "evidenceLevel": "moderate",
+    "conflictingFindings": [
+      "Some studies measured serum changes without consistent symptom-related outcomes."
+    ],
+    "uncertaintyNotes": [
+      "Evidence in the bundled dataset is mechanistic and not individualized.",
+      "Dose-response conclusions are outside scope."
+    ],
+    "provenanceCitations": [
+      "Nutrients review on magnesium and vitamin D metabolism",
+      "Supplement interactions handbook excerpt"
+    ]
+  },
+  {
+    "id": "ev-iron-magnesium",
+    "relatedCanonicalNames": [
+      "iron with vitamin c",
+      "magnesium glycinate"
+    ],
+    "title": "Mineral co-administration absorption considerations",
+    "summary": "Some literature reports reduced absorption when minerals are co-administered, while protocols vary.",
+    "observedEffect": "Documented findings note potential competition in gastrointestinal absorption when iron and magnesium products are taken together.",
+    "evidenceLevel": "limited",
+    "conflictingFindings": [
+      "Study conditions are inconsistent across formulations and meal timing."
+    ],
+    "uncertaintyNotes": [
+      "Bundled evidence does not resolve real-world formulation differences.",
+      "No scheduling guidance is provided."
+    ],
+    "provenanceCitations": [
+      "Trace mineral absorption review",
+      "Clinical nutrition methods note"
+    ]
+  },
+  {
+    "id": "ev-zinc-iron",
+    "relatedCanonicalNames": [
+      "iron with vitamin c",
+      "zinc with copper"
+    ],
+    "title": "Iron and zinc competitive uptake",
+    "summary": "Reference material describes overlapping intestinal transport considerations for iron and zinc.",
+    "observedEffect": "Documented observations suggest competitive uptake may be relevant in some study settings involving iron and zinc.",
+    "evidenceLevel": "moderate",
+    "conflictingFindings": [
+      "Not all studies observed the same magnitude of interaction across formulations."
+    ],
+    "uncertaintyNotes": [
+      "Evidence remains context-dependent and incomplete in the local dataset."
+    ],
+    "provenanceCitations": [
+      "Mineral transport review",
+      "Micronutrient co-administration evidence summary"
+    ]
+  }
+]

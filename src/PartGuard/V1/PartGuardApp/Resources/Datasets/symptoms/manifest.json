@@ -1,0 +1,8 @@
+{
+  "name": "symptoms",
+  "version": "1.0.0",
+  "description": "Symptom-to-vehicle-component mapping dataset derived from NHTSA complaint records",
+  "recordCount": 20,
+  "producedAt": "2026-05-30",
+  "provenance": "NHTSA public vehicle complaint records aggregation (NHTSA ODI dataset)"
+}

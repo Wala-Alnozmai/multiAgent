@@ -1,0 +1,8 @@
+{
+  "name": "obd_codes",
+  "version": "1.0.0",
+  "description": "SAE J1979 / ISO 15031-5 OBD-II diagnostic trouble code reference dataset",
+  "recordCount": 40,
+  "producedAt": "2026-05-30",
+  "provenance": "SAE J1979 public standard definitions and NHTSA public recall reference data"
+}

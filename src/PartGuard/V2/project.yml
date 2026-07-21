@@ -1,0 +1,54 @@
+name: PartGuard
+options:
+  bundleIdPrefix: com.partguard
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.4"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"         # iPhone only (AQ-001: iPad unspecified)
+    ENABLE_STRICT_OBJC_MSGSEND: YES
+
+targets:
+  PartGuard:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    info:
+      path: PartGuardApp/Resources/Info.plist
+    sources:
+      - path: PartGuardApp
+        excludes:
+          - "Resources/Info.plist"
+          - "Resources/Datasets/**"
+          - "Domain/Rules/**"
+    resources:
+      - path: PartGuardApp/Resources/Datasets
+        type: folder
+      - path: PartGuardApp/Domain/Rules/NormalizationRules.json
+      - path: PartGuardApp/Domain/Rules/PartAliases.json
+      - path: PartGuardApp/Domain/Rules/ComparisonThresholds.placeholder.json
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.partguard.app
+        PRODUCT_NAME: PartGuard
+        INFOPLIST_FILE: PartGuardApp/Resources/Info.plist
+        SWIFT_STRICT_CONCURRENCY: complete
+        OTHER_SWIFT_FLAGS: "-strict-concurrency=complete"
+
+  PartGuardTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: PartGuardTests
+    dependencies:
+      - target: PartGuard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.partguard.tests
+        SWIFT_STRICT_CONCURRENCY: complete

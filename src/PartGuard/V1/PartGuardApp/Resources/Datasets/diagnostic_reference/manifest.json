@@ -1,0 +1,8 @@
+{
+  "name": "diagnostic_reference",
+  "version": "1.0.0",
+  "description": "Supplemental diagnostic reference metadata for OBD codes (aliases records.json in obd_codes)",
+  "recordCount": 5,
+  "producedAt": "2026-05-30",
+  "provenance": "Derived from SAE J1979 and ISO 15031-5 public standard definitions"
+}

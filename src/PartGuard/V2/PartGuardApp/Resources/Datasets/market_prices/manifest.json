@@ -1,0 +1,8 @@
+{
+  "name": "market_prices",
+  "version": "1.0.0",
+  "description": "Sample market price observation dataset for common automotive repair parts (placeholder — AQ-003 unresolved)",
+  "recordCount": 20,
+  "producedAt": "2026-05-30",
+  "provenance": "Illustrative sample prices derived from publicly available US retail and OEM pricing data 2025-Q4 (AQ-003: acquisition and refresh cadence unspecified)"
+}

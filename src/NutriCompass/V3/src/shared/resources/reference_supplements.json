@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ref-vitamin-d3-k2",
+    "canonicalName": "vitamin d3 k2",
+    "productName": "Vitamin D3 + K2",
+    "brandName": "NutriNorth",
+    "summary": "Combination supplement containing vitamin D3 with vitamin K2 MK-7.",
+    "ingredients": [
+      {
+        "id": "ref-vitd-1",
+        "name": "Vitamin D3",
+        "amount": "125 mcg",
+        "role": "ingredient"
+      },
+      {
+        "id": "ref-vitd-2",
+        "name": "Vitamin K2 (MK-7)",
+        "amount": "120 mcg",
+        "role": "ingredient"
+      }
+    ],
+    "activeCompounds": [
+      {
+        "id": "ref-vitd-3",
+        "name": "Cholecalciferol",
+        "amount": "125 mcg",
+        "role": "active compound"
+      },
+      {
+        "id": "ref-vitd-4",
+        "name": "Menaquinone-7",
+        "amount": "120 mcg",
+        "role": "active compound"
+      }
+    ],
+    "dosageFacts": [
+      {
+        "id": "ref-vitd-5",
+        "name": "Serving Size",
+        "amount": "1 capsule",
+        "role": "label fact"
+      }
+    ],
+    "formulationDetails": [
+      "Capsule",
+      "Daily supplement"
+    ]
+  },
+  {
+    "id": "ref-magnesium-glycinate",
+    "canonicalName": "magnesium glycinate",
+    "productName": "Magnesium Glycinate",
+    "brandName": "Alta Health",
+    "summary": "Chelated magnesium supplement positioned for daily use.",
+    "ingredients": [
+      {
+        "id": "ref-mg-1",
+        "name": "Magnesium",
+        "amount": "200 mg",
+        "role": "ingredient"
+      },
+      {
+        "id": "ref-mg-2",
+        "name": "Glycine",
+        "amount": "1 g",
+        "role": "ingredient"
+      }
+    ],
+    "activeCompounds": [
+      {
+        "id": "ref-mg-3",
+        "name": "Magnesium bisglycinate chelate",
+        "amount": "200 mg",
+        "role": "active compound"
+      }
+    ],
+    "dosageFacts": [
+      {
+        "id": "ref-mg-4",
+        "name": "Serving Size",
+        "amount": "2 capsules",
+        "role": "label fact"
+      }
+    ],
+    "formulationDetails": [
+      "Capsule",
+      "Chelated mineral"
+    ]
+  },
+  {
+    "id": "ref-iron-c",
+    "canonicalName": "iron with vitamin c",
+    "productName": "Iron + Vitamin C",
+    "brandName": "Harbor Labs",
+    "summary": "Iron supplement paired with vitamin C for absorption-focused formulation.",
+    "ingredients": [
+      {
+        "id": "ref-iron-1",
+        "name": "Iron",
+        "amount": "18 mg",
+        "role": "ingredient"
+      },
+      {
+        "id": "ref-iron-2",
+        "name": "Vitamin C",
+        "amount": "90 mg",
+        "role": "ingredient"
+      }
+    ],
+    "activeCompounds": [
+      {
+        "id": "ref-iron-3",
+        "name": "Ferrous bisglycinate",
+        "amount": "18 mg",
+        "role": "active compound"
+      },
+      {
+        "id": "ref-iron-4",
+        "name": "Ascorbic acid",
+        "amount": "90 mg",
+        "role": "active compound"
+      }
+    ],
+    "dosageFacts": [
+      {
+        "id": "ref-iron-5",
+        "name": "Serving Size",
+        "amount": "1 tablet",
+        "role": "label fact"
+      }
+    ],
+    "formulationDetails": [
+      "Tablet"
+    ]
+  },
+  {
+    "id": "ref-zinc-copper",
+    "canonicalName": "zinc with copper",
+    "productName": "Zinc Balance",
+    "brandName": "Plain Form",
+    "summary": "Zinc formula paired with copper to maintain mineral balance in the product design.",
+    "ingredients": [
+      {
+        "id": "ref-zinc-1",
+        "name": "Zinc",
+        "amount": "15 mg",
+        "role": "ingredient"
+      },
+      {
+        "id": "ref-zinc-2",
+        "name": "Copper",
+        "amount": "1 mg",
+        "role": "ingredient"
+      }
+    ],
+    "activeCompounds": [
+      {
+        "id": "ref-zinc-3",
+        "name": "Zinc picolinate",
+        "amount": "15 mg",
+        "role": "active compound"
+      },
+      {
+        "id": "ref-zinc-4",
+        "name": "Copper gluconate",
+        "amount": "1 mg",
+        "role": "active compound"
+      }
+    ],
+    "dosageFacts": [
+      {
+        "id": "ref-zinc-5",
+        "name": "Serving Size",
+        "amount": "1 capsule",
+        "role": "label fact"
+      }
+    ],
+    "formulationDetails": [
+      "Capsule"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "_comment": "Placeholder thresholds — AQ-007: exact values unspecified. Update when requirements clarify.",
+  "overpricedFractionThreshold": 0.20,
+  "underpricedFractionThreshold": 0.30
+}

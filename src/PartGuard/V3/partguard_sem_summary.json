@@ -1,0 +1,12 @@
+{
+  "project_name": "PartGuard",
+  "weights": {
+    "RI": 0.35,
+    "GFR": 0.2,
+    "FSS": 0.25,
+    "SCR": 0.2
+  },
+  "interval_count": 2,
+  "mean_SEM": 0.4215500820050849,
+  "output_csv": "/Users/obiedaananbeh/Documents/Claude/Projects/MultiAgent/PartGurd-V3/partguard_sem_intervals.csv"
+}

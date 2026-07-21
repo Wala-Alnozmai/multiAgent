@@ -1,0 +1,27 @@
+{
+  "project_name": "PartGuard",
+  "weights": {
+    "CC": 0.15,
+    "WMT": 0.2,
+    "CBT": 0.25,
+    "RFT": 0.2,
+    "LCOT": 0.2
+  },
+  "final_snapshot": {
+    "date": "2026-05-31",
+    "snapshot": "working_tree",
+    "CC_bar": 3.2338709677419355,
+    "WMT_bar": 13.366666666666667,
+    "CBT_bar": 1.664179104477612,
+    "RFT_bar": 5.6,
+    "LCOT_bar": 11.833333333333334,
+    "CC_norm": 0.6739727368417863,
+    "WMT_norm": 0.5379531299818463,
+    "CBT_norm": 0.4382849168403413,
+    "RFT_norm": 0.5779296016101543,
+    "LCOT_norm": 0.5596670632019258,
+    "SSM": 0.4542229013048614
+  },
+  "note": "SSM computed using exponential normalization per Eq.(12\u201314).",
+  "output_csv": "/sessions/eloquent-dazzling-einstein/mnt/MultiAgent/PartGurd-V3/partguard_ssm_snapshots.csv"
+}
