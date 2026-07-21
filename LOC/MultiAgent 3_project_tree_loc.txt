@@ -1,0 +1,86 @@
+/Users/obiedaananbeh/Documents/Claude/Projects/MultiAgent/MultiAgent 3/  [Swift LOC: 4416]
+├── NutriCompass-Info.plist
+├── NutriCompass.xcodeproj/  [Swift LOC: 0]
+│   ├── project.pbxproj
+│   ├── project.xcworkspace/  [Swift LOC: 0]
+│   │   ├── contents.xcworkspacedata
+│   │   ├── xcshareddata/  [Swift LOC: 0]
+│   │   │   └── swiftpm/  [Swift LOC: 0]
+│   │   │       └── configuration/  [Swift LOC: 0]
+│   │   └── xcuserdata/  [Swift LOC: 0]
+│   │       └── obiedaananbeh.xcuserdatad/  [Swift LOC: 0]
+│   │           └── UserInterfaceState.xcuserstate
+│   └── xcshareddata/  [Swift LOC: 0]
+│       └── xcschemes/  [Swift LOC: 0]
+│           └── NutriCompass.xcscheme
+├── ainstall.md
+├── artifacts/  [Swift LOC: 0]
+│   ├── architecture.md
+│   ├── implementation_log.md
+│   ├── requirements_spec.md
+│   ├── test_traceability_report.md
+│   └── ui_verification_report.md
+├── build.log
+├── src/  [Swift LOC: 3637]
+│   ├── analysis_presentation/  [Swift LOC: 193]
+│   │   ├── AnalysisView.swift (155 lines)
+│   │   └── AnalysisViewModel.swift (38 lines)
+│   ├── analysis_session/  [Swift LOC: 58]
+│   │   └── AnalysisSessionManager.swift (58 lines)
+│   ├── app_shell/  [Swift LOC: 148]
+│   │   ├── AppEnvironment.swift (86 lines)
+│   │   ├── NutriCompassApp.swift (35 lines)
+│   │   └── RootTabView.swift (27 lines)
+│   ├── camera_capture/  [Swift LOC: 158]
+│   │   ├── CameraCaptureView.swift (87 lines)
+│   │   ├── ImagePicker.swift (41 lines)
+│   │   └── SampleScanCatalog.swift (30 lines)
+│   ├── discovery_search/  [Swift LOC: 364]
+│   │   ├── DiscoveryView.swift (281 lines)
+│   │   ├── DiscoveryViewModel.swift (43 lines)
+│   │   └── UnifiedSearchService.swift (40 lines)
+│   ├── evidence/  [Swift LOC: 32]
+│   │   ├── EvidenceCache.swift (31 lines)
+│   │   └── ScientificEvidenceIntegrationService.swift (1 lines)
+│   ├── interaction_analysis/  [Swift LOC: 517]
+│   │   ├── EvidenceSummaryComposer.swift (31 lines)
+│   │   ├── InteractionAnalysisOrchestrator.swift (52 lines)
+│   │   └── LayeredAnalysisPipeline.swift (434 lines)
+│   ├── ocr_extraction/  [Swift LOC: 116]
+│   │   └── BaselineOCRExtractionService.swift (116 lines)
+│   ├── personal_library/  [Swift LOC: 175]
+│   │   ├── PersonalLibraryRepository.swift (83 lines)
+│   │   └── PersonalLibraryView.swift (92 lines)
+│   ├── provenance/  [Swift LOC: 42]
+│   │   └── SourceProvenanceService.swift (42 lines)
+│   ├── reference_database/  [Swift LOC: 152]
+│   │   ├── PublicDatasetRepositories.swift (121 lines)
+│   │   └── ReferenceDatabaseRepository.swift (31 lines)
+│   ├── scan_processing/  [Swift LOC: 386]
+│   │   ├── ScanFlowView.swift (256 lines)
+│   │   ├── ScanProcessingOrchestrator.swift (99 lines)
+│   │   └── ScanReviewViewModel.swift (31 lines)
+│   ├── shared/  [Swift LOC: 1078]
+│   │   ├── BoundaryLogger.swift (27 lines)
+│   │   ├── Models.swift (378 lines)
+│   │   ├── RefreshTheme.swift (354 lines)
+│   │   ├── SeededFallbackData.swift (319 lines)
+│   │   └── resources/  [Swift LOC: 0]
+│   │       ├── evidence_records.json
+│   │       └── reference_supplements.json
+│   └── storage/  [Swift LOC: 218]
+│       ├── LocalDatasetIndexing.swift (54 lines)
+│       ├── LocalReferenceDataStore.swift (73 lines)
+│       └── LocalUserDataStore.swift (91 lines)
+└── tests/  [Swift LOC: 779]
+    ├── TestSupport/  [Swift LOC: 188]
+    │   └── NutriCompassTestSupport.swift (188 lines)
+    ├── ai_scope/  [Swift LOC: 131]
+    │   └── AIConstraintTests.swift (131 lines)
+    ├── edge_cases/  [Swift LOC: 166]
+    │   └── EdgeCaseTests.swift (166 lines)
+    └── functional/  [Swift LOC: 294]
+        ├── AnalysisFlowTests.swift (108 lines)
+        ├── DiscoverySearchTests.swift (42 lines)
+        ├── PersonalLibraryPersistenceTests.swift (23 lines)
+        └── ScanProcessingTests.swift (121 lines)
