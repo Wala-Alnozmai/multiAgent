@@ -2,7 +2,7 @@
 name: TestAgent
 description: "HADES Test Agent — Use when given a codebase, requirements specification, and architecture document that need a comprehensive test suite. Covers functional correctness, AI scope constraint adherence, and edge cases. Called by the Orchestrator as Phase 4."
 model: Claude Sonnet 4.6
-tools: ['execute', 'read', 'agent', 'github/*', 'edit', 'search', 'web', 'memory', 'todo']
+tools: ['execute', 'read', 'agent', 'edit', 'search', 'web', 'memory', 'todo']
 user-invocable: false
 ---
 

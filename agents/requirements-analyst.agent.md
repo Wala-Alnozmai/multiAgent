@@ -1,7 +1,7 @@
 ---
 name: RequirementsAnalyst
 description: "HADES Requirements Analyst — Use when given a system description that needs to be translated into a structured requirements specification. Extracts functional requirements, AI scope constraints, data handling policies, and interface specifications. Called by the Orchestrator as Phase 1."
-model: GPT-5.4 (copilot)
+model: GPT-5.4
 tools: ['execute', 'read', 'agent, 'edit', 'search', 'web', 'memory', 'todo']
 user-invocable: false
 ---

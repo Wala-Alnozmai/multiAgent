@@ -1,7 +1,7 @@
 ---
 name: UIVerificationAgent
 description: "HADES UI Verification Agent — Use when given a UI/UX specification and a rendered frontend that needs to be evaluated for specification adherence. Classifies each design element as conformant, partially conformant, or non-conformant. Called by the Orchestrator as Phase 5."
-model: Gemini 2.5 Pro (copilot)
+model: Gemini 2.5 Pro
 tools: ['execute', 'read', 'agent', 'edit', 'search', 'web', 'memory', 'todo']
 user-invocable: false
 ---

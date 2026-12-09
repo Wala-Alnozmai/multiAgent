@@ -1,7 +1,7 @@
 ---
 name: DesignModeler
 description: "HADES Design Modeler — Use when given a requirements specification that needs to be translated into a system architecture document. Produces component diagrams, data flow specifications, and a constraint map. Called by the Orchestrator as Phase 2."
-model: GPT-5.4 (copilot)
+model: GPT-5.4
 tools: ['execute', 'read', 'agent', 'edit', 'search', 'web', 'memory', 'todo']
 user-invocable: false
 ---

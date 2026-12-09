@@ -1,8 +1,8 @@
 ---
 name: ImplementationAgent
 description: "HADES Implementation Agent — Use when given an architecture document and interface specifications that need to be turned into working code. Writes modular, testable code with structured logs at component boundaries. Called by the Orchestrator as Phase 3."
-model: Claude Sonnet 4.6 (copilot)
-tools: ['execute', 'read', 'agent', 'github/*', 'edit', 'search', 'web', 'memory', 'todo']
+model: Claude Sonnet 4.6
+tools: ['execute', 'read', 'agent', 'edit', 'search', 'web', 'memory', 'todo']
 user-invocable: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: Orchestrator
 description: "HADES Orchestrator — Use when starting a full SDLC development task. Delegates to specialist subagents: Requirements Analyst, Design Modeler, Implementation Agent, Test Agent, UI Verification Agent. Never generates content itself."
-model: GPT-5.4 (copilot)
+model: GPT-5.4 
 tools: ['read/readFile', 'agent', 'memory']
 ---
 
